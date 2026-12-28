@@ -1,0 +1,52 @@
+{
+ "net_max_abs_err": 1.6093254089355469e-06,
+ "vel_head_max_abs_err": 7.748603820800781e-07,
+ "vel_head_vs_truth_rmse": [
+  0.07917541265487671,
+  0.062107738107442856,
+  0.04789453372359276
+ ],
+ "arm_swing_mismatch_steps": [
+  250,
+  400,
+  700,
+  1100,
+  1250,
+  1350,
+  1550
+ ],
+ "switch_steps": [
+  50,
+  250,
+  400,
+  500,
+  700,
+  900,
+  1100,
+  1250,
+  1350,
+  1550
+ ],
+ "standing_change_steps": [
+  50,
+  425,
+  500,
+  1580
+ ],
+ "steps": 1800,
+ "policy_obs_max_abs_err": 5.0067901611328125e-06,
+ "hist_obs_max_abs_err": 5.0067901611328125e-06,
+ "action_max_abs_err": 5.0067901611328125e-06,
+ "heading_obs_max_abs_err": 1.3710256707710755e-06,
+ "psi_ref_max_abs_err": 1.235384217146418e-06,
+ "t_since_max_abs_err": 3.7765502751696545e-06,
+ "heading_obs_nonzero_steps": 1027,
+ "heading_obs_max_abs_isaac": 0.0917820930480957,
+ "phase_step_err_max": 0.025000000000000022,
+ "start_events": 2,
+ "standing_mismatch_steps": 2,
+ "prev_cmd_max_abs_err": 0.0,
+ "leg_target_max_abs_err": 1.2516975402832031e-06,
+ "arm_swing_target_max_abs_err": 0.1982623099019607,
+ "worst_policy_obs_step": 757
+}

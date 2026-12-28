@@ -1,0 +1,400 @@
+{
+ "task": "Unitree-G1-SuperLoco-13",
+ "checkpoint": "isaaclab/checkpoint/model_2000.pt (run 2026-11-14_13-39-25_v3a_full13)",
+ "isaac_joint_names": [
+  "left_hip_pitch_joint",
+  "right_hip_pitch_joint",
+  "waist_yaw_joint",
+  "left_hip_roll_joint",
+  "right_hip_roll_joint",
+  "waist_roll_joint",
+  "left_hip_yaw_joint",
+  "right_hip_yaw_joint",
+  "waist_pitch_joint",
+  "left_knee_joint",
+  "right_knee_joint",
+  "left_shoulder_pitch_joint",
+  "right_shoulder_pitch_joint",
+  "left_ankle_pitch_joint",
+  "right_ankle_pitch_joint",
+  "left_shoulder_roll_joint",
+  "right_shoulder_roll_joint",
+  "left_ankle_roll_joint",
+  "right_ankle_roll_joint",
+  "left_shoulder_yaw_joint",
+  "right_shoulder_yaw_joint",
+  "left_elbow_joint",
+  "right_elbow_joint",
+  "left_wrist_roll_joint",
+  "right_wrist_roll_joint",
+  "left_wrist_pitch_joint",
+  "right_wrist_pitch_joint",
+  "left_wrist_yaw_joint",
+  "right_wrist_yaw_joint"
+ ],
+ "default_joint_pos": [
+  -0.10000000149011612,
+  -0.10000000149011612,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.30000001192092896,
+  0.30000001192092896,
+  0.30000001192092896,
+  0.30000001192092896,
+  -0.20000000298023224,
+  -0.20000000298023224,
+  0.25,
+  -0.25,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.9700000286102295,
+  0.9700000286102295,
+  0.15000000596046448,
+  -0.15000000596046448,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "stiffness": [
+  100.0,
+  100.0,
+  200.0,
+  100.0,
+  100.0,
+  500.0,
+  100.0,
+  100.0,
+  500.0,
+  150.0,
+  150.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0,
+  40.0
+ ],
+ "damping": [
+  2.0,
+  2.0,
+  5.0,
+  2.0,
+  2.0,
+  10.0,
+  2.0,
+  2.0,
+  10.0,
+  4.0,
+  4.0,
+  1.0,
+  1.0,
+  2.0,
+  2.0,
+  1.0,
+  1.0,
+  2.0,
+  2.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "armature": [
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582
+ ],
+ "effort_limit": [
+  88.0,
+  88.0,
+  88.0,
+  139.0,
+  139.0,
+  100.0,
+  88.0,
+  88.0,
+  100.0,
+  139.0,
+  139.0,
+  25.0,
+  25.0,
+  25.0,
+  25.0,
+  25.0,
+  25.0,
+  25.0,
+  25.0,
+  25.0,
+  25.0,
+  25.0,
+  25.0,
+  25.0,
+  25.0,
+  5.0,
+  5.0,
+  5.0,
+  5.0
+ ],
+ "velocity_limit": [
+  32.0,
+  32.0,
+  32.0,
+  20.0,
+  20.0,
+  37.0,
+  32.0,
+  32.0,
+  37.0,
+  20.0,
+  20.0,
+  37.0,
+  37.0,
+  37.0,
+  37.0,
+  37.0,
+  37.0,
+  37.0,
+  37.0,
+  37.0,
+  37.0,
+  37.0,
+  37.0,
+  37.0,
+  37.0,
+  22.0,
+  22.0,
+  22.0,
+  22.0
+ ],
+ "actuator_group": [
+  "N7520-14.3",
+  "N7520-14.3",
+  "N7520-14.3",
+  "N7520-22.5",
+  "N7520-22.5",
+  "waist_lock",
+  "N7520-14.3",
+  "N7520-14.3",
+  "waist_lock",
+  "N7520-22.5",
+  "N7520-22.5",
+  "N5020-16",
+  "N5020-16",
+  "N5020-16",
+  "N5020-16",
+  "N5020-16",
+  "N5020-16",
+  "N5020-16",
+  "N5020-16",
+  "N5020-16",
+  "N5020-16",
+  "N5020-16",
+  "N5020-16",
+  "N5020-16",
+  "N5020-16",
+  "W4010-25",
+  "W4010-25",
+  "W4010-25",
+  "W4010-25"
+ ],
+ "action_joint_names": [
+  "left_hip_pitch_joint",
+  "left_hip_roll_joint",
+  "left_hip_yaw_joint",
+  "left_knee_joint",
+  "left_ankle_pitch_joint",
+  "left_ankle_roll_joint",
+  "right_hip_pitch_joint",
+  "right_hip_roll_joint",
+  "right_hip_yaw_joint",
+  "right_knee_joint",
+  "right_ankle_pitch_joint",
+  "right_ankle_roll_joint",
+  "waist_yaw_joint"
+ ],
+ "action_scale": 0.25,
+ "arm_joint_names": [
+  "left_shoulder_pitch_joint",
+  "right_shoulder_pitch_joint",
+  "left_shoulder_roll_joint",
+  "right_shoulder_roll_joint",
+  "left_shoulder_yaw_joint",
+  "right_shoulder_yaw_joint",
+  "left_elbow_joint",
+  "right_elbow_joint",
+  "left_wrist_roll_joint",
+  "right_wrist_roll_joint",
+  "left_wrist_pitch_joint",
+  "right_wrist_pitch_joint",
+  "left_wrist_yaw_joint",
+  "right_wrist_yaw_joint"
+ ],
+ "arm_hold_joint_names": [
+  "waist_roll_joint",
+  "waist_pitch_joint"
+ ],
+ "policy_obs_terms": {
+  "base_ang_vel": [
+   15
+  ],
+  "projected_gravity": [
+   15
+  ],
+  "velocity_commands": [
+   15
+  ],
+  "gait_phase": [
+   10
+  ],
+  "joint_pos_rel": [
+   145
+  ],
+  "joint_vel_rel": [
+   145
+  ],
+  "last_action": [
+   65
+  ],
+  "prev_command": [
+   15
+  ],
+  "command_delta": [
+   15
+  ],
+  "intent": [
+   15
+  ],
+  "intent_mask": [
+   5
+  ],
+  "heading_error": [
+   5
+  ]
+ },
+ "hist_obs_terms": {
+  "base_ang_vel": [
+   25,
+   3
+  ],
+  "projected_gravity": [
+   25,
+   3
+  ],
+  "joint_pos_rel": [
+   25,
+   29
+  ],
+  "joint_vel_rel": [
+   25,
+   29
+  ],
+  "last_action": [
+   25,
+   13
+  ],
+  "gait_phase": [
+   25,
+   2
+  ]
+ },
+ "policy_history": 5,
+ "hist_history": 25,
+ "step_dt": 0.02,
+ "sim_dt": 0.005,
+ "decimation": 4,
+ "cmd_cfg": {
+  "period_max": 0.8,
+  "period_min": 0.65,
+  "stand_lin_threshold": 0.05,
+  "stand_ang_threshold": 0.1,
+  "settle_lin": 0.15,
+  "settle_ang": 0.3,
+  "settle_timeout": 0.8,
+  "window": 1.5,
+  "window_min_switch": 0.2,
+  "preview_time": 0.3,
+  "head_err_clip": 0.5,
+  "start_phase": 0.55,
+  "eps_lin": 0.15,
+  "eps_lin_rel": 0.1,
+  "eps_yaw": 0.3,
+  "eps_yaw_rel": 0.15,
+  "eps_yaw_lin": 0.0,
+  "hold": 0.2
+ },
+ "cmd_limits": {
+  "vx": [
+   -0.8,
+   1.5
+  ],
+  "vy": [
+   -0.6,
+   0.6
+  ],
+  "wz": [
+   -2.0,
+   2.0
+  ]
+ },
+ "arm_cfg": {
+  "swing_amplitude": 0.2,
+  "full_swing_speed": 0.8,
+  "swing_scale_range": [
+   1.0,
+   1.0
+  ]
+ },
+ "clip_actions": 5.0
+}

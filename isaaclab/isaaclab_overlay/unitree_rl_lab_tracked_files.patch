@@ -1,0 +1,44 @@
+diff --git a/source/unitree_rl_lab/unitree_rl_lab/assets/robots/unitree.py b/source/unitree_rl_lab/unitree_rl_lab/assets/robots/unitree.py
+index e78413a..70bb32a 100644
+--- a/source/unitree_rl_lab/unitree_rl_lab/assets/robots/unitree.py
++++ b/source/unitree_rl_lab/unitree_rl_lab/assets/robots/unitree.py
+@@ -18,7 +18,7 @@ from isaaclab.utils import configclass
+ from unitree_rl_lab.assets.robots import unitree_actuators
+ 
+ UNITREE_MODEL_DIR = "path/to/unitree_model"  # Replace with the actual path to your unitree_model directory
+-UNITREE_ROS_DIR = "path/to/unitree_ros"  # Replace with the actual path to your unitree_ros package
++UNITREE_ROS_DIR = "path/to/unitree_ros"  # 改成你本机 unitree_ros 仓库的路径
+ 
+ 
+ @configclass
+@@ -395,12 +395,12 @@ UNITREE_G1_23DOF_CFG = UnitreeArticulationCfg(
+ )
+ 
+ UNITREE_G1_29DOF_CFG = UnitreeArticulationCfg(
+-    # spawn=UnitreeUrdfFileCfg(
+-    #     asset_path=f"{UNITREE_ROS_DIR}/robots/g1_description/g1_29dof_rev_1_0.urdf",
+-    # ),
+-    spawn=UnitreeUsdFileCfg(
+-        usd_path=f"{UNITREE_MODEL_DIR}/G1/29dof/usd/g1_29dof_rev_1_0/g1_29dof_rev_1_0.usd",
++    spawn=UnitreeUrdfFileCfg(
++        asset_path=f"{UNITREE_ROS_DIR}/robots/g1_description/g1_29dof_rev_1_0.urdf",
+     ),
++    # spawn=UnitreeUsdFileCfg(
++    #     usd_path=f"{UNITREE_MODEL_DIR}/G1/29dof/usd/g1_29dof_rev_1_0/g1_29dof_rev_1_0.usd",
++    # ),
+     init_state=ArticulationCfg.InitialStateCfg(
+         pos=(0.0, 0.0, 0.8),
+         joint_pos={
+diff --git a/source/unitree_rl_lab/unitree_rl_lab/utils/export_deploy_cfg.py b/source/unitree_rl_lab/unitree_rl_lab/utils/export_deploy_cfg.py
+index 74e7787..a0ca7bc 100644
+--- a/source/unitree_rl_lab/unitree_rl_lab/utils/export_deploy_cfg.py
++++ b/source/unitree_rl_lab/unitree_rl_lab/utils/export_deploy_cfg.py
+@@ -52,6 +52,8 @@ def export_deploy_cfg(env: ManagerBasedRLEnv, log_dir):
+     action_terms = zip(action_names, env.action_manager._terms.values())
+     cfg["actions"] = {}
+     for action_name, action_term in action_terms:
++        if action_term.action_dim == 0:  # e.g. scripted arm swing, not a policy output
++            continue
+         term_cfg = action_term.cfg.copy()
+         if isinstance(term_cfg.scale, float):
+             term_cfg.scale = [term_cfg.scale for _ in range(action_term.action_dim)]
